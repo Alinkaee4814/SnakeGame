@@ -1,12 +1,5 @@
-
-from game import Game
-
-
-def main():
-
-    game = Game()
-    game.run()
-
+from game import GuessNumberGame
 
 if __name__ == "__main__":
-    main()
+    game = GuessNumberGame()
+    game.run_pygame_loop()
