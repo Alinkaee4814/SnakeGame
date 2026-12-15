@@ -1,6 +1,4 @@
-
-
-
+# Конфигурационные параметры
 SCREEN_WIDTH = 800
 SCREEN_HEIGHT = 600
 
@@ -8,7 +6,6 @@ CELL_SIZE = 20
 
 SNAKE_SPEED = 10
 
-# Цвета (R, G, B)
 BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
 RED = (255, 0, 0)
