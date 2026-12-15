@@ -1,10 +1,9 @@
 # Все тексты игры в одном месте для удобства локализации
-from config import MIN_NUMBER, MAX_NUMBER, MAX_ATTEMPTS
+from config import SCREEN_WIDTH, SCREEN_HEIGHT, SNAKE_SPEED
 
-WELCOME = "Добро пожаловать в игру 'Угадай число'!"
-INPUT_PROMPT = f"Введите число от {MIN_NUMBER} до {MAX_NUMBER}: "
-WIN = "Поздравляю! Вы угадали число!"
-LOSE = "Сожалению, попытки закончились. Загаданное число: {number}"
-TOO_LOW = "Слишком мало! Попробуйте больше."
-TOO_HIGH = "Слишком много! Попробуйте меньше."
-INVALID_INPUT = "Ошибка! Введите целое число."
+CAPTION = "Змейка"
+WELCOME = "Добро пожаловать в игру 'Змейка'!"
+SCORE_TEXT = "Счёт: {score}"
+PAUSE_TEXT = "Пауза. Нажмите ПРОБЕЛ, чтобы продолжить"
+GAME_OVER = "Игра окончена! Ваш счёт: {score}"
+RESTART_PROMPT = "Нажмите R для новой игры или ESC для выхода"
